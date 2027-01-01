@@ -1,0 +1,8 @@
+out/
+hospital-data/
+build/
+dist/
+nbproject/private/
+*.class
+.idea/
+*.iml
